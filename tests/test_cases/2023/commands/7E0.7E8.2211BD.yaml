@@ -1,26 +1,26 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4092
+    TROC_EOT_ECM: 79.2
   response: 7E8056211BD0DC3
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4176
+    TROC_EOT_ECM: 81.3
   response: 7E8056211BD0DD8
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4268
+    TROC_EOT_ECM: 83.6
   response: 7E8056211BD0DEF
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4292
+    TROC_EOT_ECM: 84.2
   response: 7E8056211BD0DF5
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4384
+    TROC_EOT_ECM: 86.5
   response: 7E8056211BD0E0C
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4448
+    TROC_EOT_ECM: 88.1
   response: 7E8056211BD0E1C
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4472
+    TROC_EOT_ECM: 88.7
   response: 7E8056211BD0E22
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4532
+    TROC_EOT_ECM: 90.2
   response: 7E8056211BD0E31
