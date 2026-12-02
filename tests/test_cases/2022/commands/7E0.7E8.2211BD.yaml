@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.142
+    TROC_EOT_ECM: 12.4
   response: 7E8056211BD0B27
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.2308
+    TROC_EOT_ECM: 34.6
   response: 7E8056211BD0C05
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.324
+    TROC_EOT_ECM: 57.9
   response: 7E8056211BD0CEE
 - expected_values:
-    TROC_OIL_LEVEL_WARN: 1.4392
+    TROC_EOT_ECM: 86.7
   response: 7E8056211BD0E0E
