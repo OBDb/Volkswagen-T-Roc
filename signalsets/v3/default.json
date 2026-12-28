@@ -1236,7 +1236,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1160"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
-    {"id": "TROC_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
+    {"id": "TROC_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "1161"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
